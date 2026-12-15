@@ -4,132 +4,402 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Who Owns the Building? — KCK Tenant Union at Harmony Heights</title>
-<meta name="description" content="Written by tenants — about the buildings tenants live in. Most low-income housing is owned by private companies, not the government. This directory puts ownership on the record, building by building.">
+<meta name="description" content="Written by tenants — about the buildings tenants live in. A tenant-written directory of the private owners of low-income housing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
-  body { font-family: Georgia, 'Times New Roman', serif; margin: 0; color: #1a1a1a; background: #ffffff; }
-  header { background: #7a1f1f; color: #fff; padding: 2.5rem 1.5rem; text-align: center; }
-  header h1 { margin: 0; font-size: 2rem; line-height: 1.2; }
-  header p { margin: .5rem 0 0; font-style: italic; }
-  main { max-width: 820px; margin: 0 auto; padding: 2rem 1.5rem; line-height: 1.6; }
-  h2 { color: #7a1f1f; margin-top: 2.2rem; }
-  h3 { margin-bottom: .3rem; }
-  footer { text-align: center; padding: 1.5rem; color: #555; font-size: .9rem; border-top: 1px solid #ddd; }
-  a { color: #7a1f1f; }
-  .spotlight, .card, .note { border: 1px solid #ddd; border-left: 4px solid #7a1f1f; padding: 1rem 1.25rem; margin: 1rem 0; background: #fdf8f8; }
-  .stats { display: flex; flex-wrap: wrap; gap: 1rem; }
-  .stat { flex: 1 1 200px; border: 1px solid #ddd; padding: 1rem; text-align: center; }
-  .stat strong { display: block; font-size: 1.4rem; color: #7a1f1f; }
-  .tag { font-size: .8rem; letter-spacing: .05em; text-transform: uppercase; color: #7a1f1f; }
-  ol.money li { margin-bottom: .8rem; }
-  .back { font-size: .95rem; }
+:root{color-scheme:light dark;--bg:#fffef9;--surface:#ffffff;--surface2:#f6f2e7;--text:#111111;--dim:#5c5648;--border:#111111;--accent:#c1271d;--teal:#0e5a4d;--amber:#b97d0a;--amber-bg:#fdf3d7;--red-bg:#fdecea;--teal-bg:#e6f2ee;--radius:10px}
+@media (prefers-color-scheme:dark){:root{--bg:#14120e;--surface:#1e1b16;--surface2:#26221b;--text:#f5f1e6;--dim:#b3ab98;--border:#f5f1e6;--accent:#ff6b5e;--teal:#4cc2ab;--amber:#e9a426;--amber-bg:#33290f;--red-bg:#3a1712;--teal-bg:#123129}}
+*{box-sizing:border-box}
+body{font-family:system-ui,sans-serif;background:var(--bg);color:var(--text);margin:0;padding-bottom:64px;font-size:16px;line-height:1.5}
+.poster{font-family:'Archivo',system-ui,sans-serif;font-weight:900;letter-spacing:-.02em;line-height:.95;text-transform:uppercase}
+.hard-border{border:2px solid var(--border)}
+.hard-shadow{box-shadow:4px 4px 0 var(--text)}
+.col{max-width:1024px;margin:0 auto;padding-left:16px;padding-right:16px}
+.eyebrow{font-family:'Archivo',system-ui,sans-serif;font-weight:700;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:13vw;margin:8px 0 0}
+@media(min-width:640px){h1{font-size:60px}}
+@media(min-width:768px){h1{font-size:72px}}
+.intro{margin-top:12px;font-size:16px;max-width:42rem}
+@media(min-width:768px){.intro{font-size:18px}}
+.inverted{background:var(--text);color:var(--bg);border-radius:12px;padding:16px;margin-top:16px;max-width:42rem}
+.inverted .eyebrow{color:var(--amber)}
+.inverted .poster{font-size:24px;margin-top:8px}
+@media(min-width:768px){.inverted .poster{font-size:30px}}
+.inverted p{font-size:14px;margin-top:8px}
+@media(min-width:768px){.inverted p{font-size:16px}}
+.card{background:var(--surface);border-radius:12px;padding:16px}
+h2.poster{font-size:30px;margin:0}
+@media(min-width:768px){h2.poster{font-size:36px}}
+h2.sm{font-size:24px}
+@media(min-width:768px){h2.sm{font-size:30px}}
+.dim{color:var(--dim)} .small{font-size:14px} .xs{font-size:12px}
+section{margin-top:40px}
+.btn{font-family:'Archivo',system-ui,sans-serif;font-weight:700;border:2px solid var(--border);min-height:36px;cursor:pointer;text-decoration:none;display:inline-block}
+.pill{border-radius:999px;padding:6px 12px;font-size:14px;background:var(--surface);color:var(--text)}
+.pill[aria-pressed="true"]{background:var(--text);color:var(--bg)}
+select.pill{appearance:none}
+.grid2{display:grid;gap:12px}
+@media(min-width:640px){.grid2{grid-template-columns:1fr 1fr}}
+.grid3{display:grid;gap:8px}
+@media(min-width:640px){.grid3{grid-template-columns:1fr 1fr 1fr}}
+.tile{border-radius:8px;padding:12px;text-align:left;background:var(--surface)}
+.tile .name{font-family:'Archivo',system-ui,sans-serif;font-weight:900;font-size:18px}
+.tile .status{font-size:12px;font-weight:700;text-transform:uppercase;margin-top:2px}
+.tile.selected{background:var(--text);color:var(--bg)}
+.searchrow{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+@media(min-width:640px){.searchrow{flex-direction:row}}
+.searchrow input{flex:1;border-radius:12px;padding:12px 16px;font-size:16px;background:var(--surface);color:var(--text)}
+.cta{background:var(--accent);color:#fff;border-radius:12px;padding:12px 20px;text-align:center;font-family:'Archivo',system-ui,sans-serif;font-weight:900;text-transform:uppercase}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:20px;text-align:center}
+.stat{background:var(--surface);border-radius:12px;padding:12px}
+.stat .num{font-family:'Archivo',system-ui,sans-serif;font-weight:900;font-size:24px}
+@media(min-width:768px){.stat .num{font-size:30px}}
+.stat .cap{font-size:11px;color:var(--dim);font-weight:700;text-transform:uppercase}
+@media(min-width:768px){.stat .cap{font-size:12px}}
+.panel2{background:var(--surface2);border-radius:16px;padding:16px}
+@media(min-width:768px){.panel2{padding:20px}}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.step{border-radius:999px;padding:6px 12px;font-size:12px;font-family:'Archivo',system-ui,sans-serif;font-weight:700;background:var(--surface);color:var(--text)}
+.step[aria-pressed="true"]{background:var(--accent);color:#fff}
+.stepbody{margin-top:12px;min-height:64px;font-size:16px}
+.navrow{display:flex;gap:8px}
+.navbtn{border-radius:8px;padding:8px 16px;background:var(--surface);color:var(--text)}
+.navbtn.next{background:var(--text);color:var(--bg)}
+.badge{font-size:11px;font-family:'Archivo',system-ui,sans-serif;font-weight:900;text-transform:uppercase;padding:2px 8px;border-radius:4px;background:var(--surface2);display:inline-block}
+.badge.private{color:var(--accent)} .badge.lihtc{color:var(--amber)} .badge.nonprofit,.badge.public{color:var(--teal)}
+.bcard{border-radius:12px;background:var(--surface);padding:16px;width:100%;text-align:left;font:inherit;color:var(--text)}
+.bcard.selected{box-shadow:4px 4px 0 var(--accent)}
+.bcard .top{display:flex;justify-content:space-between;gap:8px}
+.bcard .units{font-family:'Archivo',system-ui,sans-serif;font-weight:900;font-size:18px;white-space:nowrap}
+.bcard .bname{font-family:'Archivo',system-ui,sans-serif;font-weight:900;font-size:20px;margin-top:6px;line-height:1.15}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.profile{border-radius:16px;background:var(--surface);padding:16px;margin-top:24px}
+@media(min-width:768px){.profile{padding:24px}}
+.profile h3.poster{font-size:30px;margin-top:8px}
+@media(min-width:768px){.profile h3.poster{font-size:36px}}
+.subhead{font-family:'Archivo',system-ui,sans-serif;font-weight:900;text-transform:uppercase;font-size:14px;letter-spacing:.05em;margin-top:24px}
+.chainbox{border-radius:8px;padding:12px;background:var(--surface)}
+.chainbox .lab{font-size:11px;font-family:'Archivo',system-ui,sans-serif;font-weight:700;text-transform:uppercase;color:var(--dim)}
+.chainbox .val{font-weight:700;font-size:14px}
+@media(min-width:768px){.chainbox .val{font-size:16px}}
+.arrow{text-align:center;font-weight:900;line-height:1;padding:2px 0}
+.rent{border-radius:8px;padding:12px;background:var(--red-bg);margin-top:8px}
+.rent .head{font-family:'Archivo',system-ui,sans-serif;font-weight:900}
+.fight{list-style:none;padding:0;margin:8px 0 0}
+.fight li{display:flex;gap:8px;font-size:14px;border-radius:8px;padding:12px;background:var(--surface);margin-bottom:8px;border:2px solid var(--border)}
+.fight .mark{color:var(--accent);font-weight:900}
+.roster{display:grid;gap:8px;margin-top:8px}
+@media(min-width:640px){.roster{grid-template-columns:1fr 1fr}}
+.rpos{border-radius:8px;padding:12px;display:flex;justify-content:space-between;background:var(--surface2)}
+.rpos .t{font-family:'Archivo',system-ui,sans-serif;font-weight:700;font-size:14px}
+.empty{background:var(--surface2);border-radius:8px;padding:12px;font-size:14px}
+.thumbs{display:inline-flex;gap:6px;font-family:'Archivo',system-ui,sans-serif;font-weight:700}
+.thumb{border-radius:999px;padding:4px 8px;font-size:12px}
+.thumb.up{background:var(--teal-bg);color:var(--teal)} .thumb.down{background:var(--red-bg);color:var(--accent)}
+.thumb.big{font-size:16px;padding:6px 12px}
+.formpanel{border-radius:16px;background:var(--surface);padding:16px;margin-top:16px}
+label{display:block;font-size:12px;font-family:'Archivo',system-ui,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--dim);margin-bottom:4px}
+input,select,textarea{width:100%;border-radius:8px;padding:8px 12px;font-size:14px;background:var(--surface);color:var(--text);font-family:system-ui,sans-serif}
+.fgrid{display:grid;gap:8px}
+@media(min-width:640px){.fgrid{grid-template-columns:1fr 1fr}}
+.toggle{display:flex;gap:8px}
+.toggle button{flex:1;border-radius:12px;padding:12px;font-size:24px;font-family:'Archivo',system-ui,sans-serif;font-weight:900;background:var(--surface);color:var(--text)}
+.toggle button.sel-up{background:var(--teal);color:#fff}
+.toggle button.sel-down{background:var(--accent);color:#fff}
+.submit{width:100%;border-radius:12px;padding:12px;background:var(--accent);color:#fff;font-family:'Archivo',system-ui,sans-serif;font-weight:900;text-transform:uppercase;text-align:center}
+.submit.black{background:var(--text);color:var(--bg)}
+.rescard{border-radius:8px;padding:12px;background:var(--surface)}
+.rescard .kind{font-size:11px;font-family:'Archivo',system-ui,sans-serif;font-weight:900;text-transform:uppercase;color:var(--dim)}
+.rescard .rname{font-family:'Archivo',system-ui,sans-serif;font-weight:700;margin-top:2px}
+a{color:var(--accent)}
+.spotlight2{background:var(--text);color:var(--bg);border-radius:16px;padding:16px}
+@media(min-width:768px){.spotlight2{padding:24px}}
+.spotlight2 .eyebrow{color:var(--amber)}
+.spotlight2 h2{font-size:30px;margin-top:8px}
+@media(min-width:768px){.spotlight2 h2{font-size:48px}}
+.innerbox{border-radius:12px;padding:12px;border:2px solid var(--bg);font-size:14px}
+.innerbox .statn{font-family:'Archivo',system-ui,sans-serif;font-weight:900;font-size:24px}
+.stepcard{border-radius:12px;background:var(--surface);padding:16px;margin-bottom:8px}
+.stepcard .t{font-family:'Archivo',system-ui,sans-serif;font-weight:900}
+footer{font-size:12px;color:var(--dim);margin-top:16px;padding-bottom:16px}
 </style>
 </head>
 <body>
-<header>
-  <h1>Who owns the building?</h1>
-  <p>Written by tenants — about the buildings tenants live in</p>
+<header class="col" style="padding-top:24px;padding-bottom:20px">
+  <div class="eyebrow">Written by tenants — about the buildings tenants live in</div>
+  <h1 class="poster">Who owns<br>the building?</h1>
+  <p class="intro">Most low-income housing in America is not owned by the government. It is owned by private companies — LLCs, tax-credit partnerships, and out-of-state firms — and paid for with residents' rent plus a monthly government check. Residents are rarely told who actually owns or manages their home, how rent must be paid, who should be on staff, or what condition the building is really in. This directory puts that on the record, building by building.</p>
+  <p class="intro">Residents put it this way: this is not just tenants "being taken advantage of" — it is a violation of their human rights. Things that are illegal, hidden, and "under the table," kept from state and federal overseers. This site puts the facts on the record, in the open.</p>
 </header>
-<main>
-  <p>Most low-income housing in America is not owned by the government. It is owned by private companies — LLCs, tax-credit partnerships, and out-of-state firms — and paid for with residents' rent plus a monthly government check. Residents are rarely told who actually owns or manages their home, how rent must be paid, who should be on staff, or what condition the building is really in. This directory puts that on the record, building by building.</p>
-  <p>Residents put it this way: this is not just tenants "being taken advantage of" — it is a violation of their human rights. Things that are illegal, hidden, and "under the table," kept from state and federal overseers. This site puts the facts on the record, in the open.</p>
 
-  <div class="spotlight">
-    <p class="tag">Spotlight — one building shows the whole pattern</p>
-    <h3>Sunrise Tower AKA Harmony Heights, Kansas City, Kansas</h3>
-    <p><strong>Steele Sunrise owns it. Monroe Group manages it. Colorado decides it.</strong></p>
+<!-- DAILY AUDIT LOG — moved to the top at Bec's direction, Dec 14, 2026 -->
+<section class="col" id="audit" style="margin-top:8px">
+  <h2 class="poster">The daily audit log</h2>
+  <p class="small" style="margin-top:4px;max-width:42rem">One tap — 👍 or 👎 — plus who you dealt with, when, what happened, how you were treated, and whether it got fixed. One entry is a bad day. Fifty dated entries are a pattern — and a pattern is evidence.</p>
+  <div style="margin-top:12px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+    <span class="thumbs"><span class="thumb up big">👍 0</span><span class="thumb down big">👎 0</span></span>
+    <span style="font-family:'Archivo',system-ui,sans-serif;font-weight:700">0 entries logged so far</span>
+  </div>
+  <div class="formpanel hard-border hard-shadow">
+    <div style="font-family:'Archivo',system-ui,sans-serif;font-weight:900;text-transform:uppercase">Log today's interaction</div>
+    <div class="toggle" style="margin-top:12px">
+      <button type="button" id="upBtn">👍 UP</button>
+      <button type="button" id="downBtn" class="sel-down">👎 DOWN</button>
+    </div>
+    <div class="fgrid" style="margin-top:12px">
+      <div><label>Building</label><select class="hard-border"><option>Sunrise Tower AKA Harmony Heights</option><option>Shadyway Plaza Tower</option><option>Somerset Plaza Tower</option><option>Greenway Park</option><option>Shadybrook Estates</option><option>Nettleton Manor</option><option>Almond Tree Apartments</option><option>Chelsea Plaza Homes</option><option>Forest Glen Estates</option><option>Sagebrook Townhomes</option><option>Turtle Hill Townhomes</option><option>Wyandotte Towers</option><option>Castle Park Apartments — St. Louis</option><option>Hillvale Apartments — St. Louis</option><option>Union Sarah Apartments — St. Louis</option></select></div>
+      <div><label>Date</label><input type="date" class="hard-border"></div>
+      <div><label>Employee / manager name</label><input class="hard-border"></div>
+      <div><label>Their role</label><input class="hard-border"></div>
+      <div><label>Interaction type</label><select class="hard-border"><option>Maintenance request</option><option>Office visit</option><option>Phone/email</option><option>Rent/fees</option><option>Inspection</option><option>Emergency</option><option>Meeting</option><option>Other</option></select></div>
+      <div><label>Resolution</label><select class="hard-border"><option>Resolved</option><option>Partly resolved</option><option>Unresolved</option><option>Still waiting</option><option>Escalated</option></select></div>
+    </div>
+    <div style="margin-top:8px"><label>What happened</label><textarea rows="3" class="hard-border"></textarea></div>
+    <div style="margin-top:8px"><label>How were you treated</label><textarea rows="2" class="hard-border"></textarea></div>
+    <p class="small dim">Entries on kcktenants.org are collected through the KCK Tenant Union Report an Issue form, so nothing is lost.</p>
+    <a class="btn submit" href="https://forms.gle/DicxpHXGtjTS6T2V7">Save entry — 👎</a>
+  </div>
+  <div class="empty" style="margin-top:12px">No entries match yet.</div>
+</section>
+
+<div class="col">
+  <div class="inverted hard-border hard-shadow">
+    <div class="eyebrow">One building shows the whole pattern — Sunrise Tower AKA Harmony Heights, Kansas City, Kansas</div>
+    <div class="poster">Steele Sunrise owns it.<br>Monroe Group manages it.<br>Colorado decides it.</div>
     <p>Owner of record: Steele Sunrise LLC, part of Steele Properties. Manager: Monroe Group Ltd., Steele's sister company. Both run from Denver, Colorado, at 6875 E Evans Ave. Residents — seniors and people with disabilities in a 12-story tower — live with elevators that don't run, untested mold, a non-stop hallway alarm, and unclosed work orders.</p>
   </div>
 
-  <h2>Editions by state</h2>
-  <p><strong>Kansas — Live · 12 buildings.</strong> The first edition: Kansas City, Wichita, Bonner Springs, and Lawrence.<br>
-  <strong>Missouri — Live · 3 buildings.</strong> St. Louis so far.<br>
-  <strong>Your state — not started yet.</strong> To report a building or start an edition, use the KCK Tenant Union <a href="https://forms.gle/DicxpHXGtjTS6T2V7">Report an Issue form</a>.</p>
+  <div class="card hard-border" style="margin-top:16px;max-width:42rem">
+    <div style="font-family:'Archivo',system-ui,sans-serif;font-weight:900;text-transform:uppercase;font-size:16px">Editions by state</div>
+    <p class="small dim" style="margin-top:4px">Each edition is a state's directory of who owns its low-income housing.</p>
+    <div class="grid3" style="margin-top:12px">
+      <button class="tile hard-border selected" data-edition="Kansas"><div class="name">Kansas</div><div class="status" style="color:var(--teal)">● Live · 12 buildings</div><div class="xs">The first edition. Kansas City, Wichita, Bonner Springs</div></button>
+      <button class="tile hard-border" data-edition="Missouri"><div class="name">Missouri</div><div class="status" style="color:var(--teal)">● Live · 3 buildings</div><div class="xs">St. Louis so far</div></button>
+      <a class="tile hard-border" href="#add-building" style="background:var(--surface2);text-decoration:none;color:var(--text)"><div class="name">Your state</div><div class="status" style="color:var(--amber)">○ Start this edition</div><div class="xs">Add your building to start it</div></a>
+    </div>
+    <p class="small" style="font-weight:700;margin-top:8px">Kansas is the first edition. Missouri is live. Yours can be next.</p>
+  </div>
+
+  <div class="searchrow">
+    <input id="search" class="hard-border hard-shadow" placeholder="Search by building name, address, owner, or manager">
+    <a class="cta hard-border hard-shadow" href="#directory">Find a building ↓</a>
+  </div>
 
   <div class="stats">
-    <div class="stat"><strong>13 of 15</strong> buildings listed are owned by private companies</div>
-    <div class="stat"><strong>1,266+</strong> low-income homes in private hands in this directory alone</div>
-    <div class="stat"><strong>1,145</strong> homes in this directory under one owner in Denver, Colorado — Steele owns them, Monroe runs them, in Kansas and Missouri both</div>
+    <div class="stat hard-border"><div class="num">13 of 15</div><div class="cap">buildings listed are owned by private companies</div></div>
+    <div class="stat hard-border"><div class="num">1,266+</div><div class="cap">low-income homes in private hands in this directory alone</div></div>
+    <div class="stat hard-border"><div class="num">1,145</div><div class="cap">homes in this directory under one owner in Denver, Colorado — Steele owns them, Monroe runs them, in Kansas and Missouri both</div></div>
   </div>
-  <p>The national picture: the National Housing Preservation Database tracks more than 5 million federally assisted homes, most of them privately owned. Private-equity firms own roughly 1 in 8 U.S. apartments — about 3 million units. Wyandotte County alone has 4,088 income-based apartments.</p>
+  <p class="xs dim" style="margin-top:12px">The national picture: the National Housing Preservation Database tracks more than 5 million federally assisted homes, most of them privately owned. Private-equity firms own roughly 1 in 8 U.S. apartments — about 3 million units. Wyandotte County alone has 4,088 income-based apartments.</p>
+</div>
 
-  <h2>Follow the money 💵</h2>
-  <ol class="money">
-    <li><strong>Residents pay 30%.</strong> In Project-Based Section 8, rent is about 30% of household income. How it must be paid is set building by building. In the Kansas City tower in this directory, it is money orders only — no checks, no digital payments — handed to a person at the office window or left in the drop box.</li>
-    <li><strong>HUD pays the rest.</strong> The federal government pays the owner the balance of the rent every month, through a Housing Assistance Payments (HAP) contract.</li>
-    <li><strong>The owner is an LLC.</strong> The building is held by a limited-liability company, often formed for that one property, owned in turn by a parent company in another state.</li>
-    <li><strong>The manager takes a fee.</strong> A management company — often the owner's own sister company — is paid a fee out of that public and resident money to run the building.</li>
-    <li><strong>Investors get the credits.</strong> Where Low-Income Housing Tax Credits (LIHTC) financed the building, investors receive tax credits in exchange for their investment, and the building must stay income-restricted for 30 years.</li>
-  </ol>
+<section class="col" style="margin-top:8px">
+  <div class="panel2 hard-border hard-shadow">
+    <h2 class="poster sm">Follow the money 💵</h2>
+    <p class="small dim" style="margin-top:4px">How a dollar moves through low-income housing — from a resident's pocket to an investor's tax return.</p>
+    <div class="steps" id="steps">
+      <button class="step hard-border" aria-pressed="true">1 · Residents pay 30%</button>
+      <button class="step hard-border" aria-pressed="false">2 · HUD pays the rest</button>
+      <button class="step hard-border" aria-pressed="false">3 · The owner is an LLC</button>
+      <button class="step hard-border" aria-pressed="false">4 · The manager takes a fee</button>
+      <button class="step hard-border" aria-pressed="false">5 · Investors get the credits</button>
+    </div>
+    <div class="stepbody" id="stepbody">In Project-Based Section 8, rent is about 30% of household income. How it must be paid is set building by building. In the Kansas City tower in this directory, it is money orders only — no checks, no digital payments — handed to a person at the office window or left in the drop box.</div>
+    <div class="navrow"><button class="btn navbtn" id="backBtn" disabled style="opacity:.4">← Back</button><button class="btn navbtn next" id="nextBtn">Next →</button></div>
+  </div>
+</section>
 
-  <h2>Directory — Kansas edition</h2>
+<main class="col" id="directory" style="margin-top:32px">
+  <h2 class="poster" id="dirTitle">The directory — Kansas edition</h2>
+  <p class="small dim" style="margin-top:4px">Tap a building for its full profile: who owns it, who runs it, how rent is paid, and what tenants are fighting for.</p>
+  <div class="filters" id="filters">
+    <button class="pill hard-border btn" aria-pressed="true" data-f="all">All buildings</button>
+    <button class="pill hard-border btn" aria-pressed="false" data-f="private">Private for-profit</button>
+    <button class="pill hard-border btn" aria-pressed="false" data-f="lihtc">Tax-credit (LIHTC)</button>
+    <button class="pill hard-border btn" aria-pressed="false" data-f="nonprofit">Nonprofit</button>
+    <button class="pill hard-border btn" aria-pressed="false" data-f="public">Public</button>
+    <select class="pill hard-border" id="citySel"><option value="all">All cities</option><option>Bonner Springs</option><option>Kansas City</option><option>Lawrence</option><option>Wichita</option><option>St. Louis</option></select>
+  </div>
+  <div class="grid2" id="grid" style="margin-top:16px"></div>
+  <div class="empty hard-border" id="noresult" style="display:none;background:var(--amber-bg);margin-top:16px">No buildings match that search yet.</div>
 
-  <div class="card"><h3>Sunrise Tower AKA Harmony Heights</h3><p>15 N 10th St, Kansas City, KS 66102 · <span class="tag">Private for-profit</span> · 195 units<br>Owner: Steele Sunrise LLC — listed in KHRC bond filings as Steele Properties IV LLC · Manager: Monroe Group Ltd. · Project-Based Section 8 + LIHTC</p></div>
-  <div class="card"><h3>Shadyway Plaza Tower</h3><p>1421 N Spruce Ave, Wichita, KS 67214 · <span class="tag">Private for-profit</span> · 100 units<br>Owner: Steele Properties III LLC · Manager: Monroe Group Ltd. · Project-Based Section 8 + LIHTC (60% AMI)</p></div>
-  <div class="card"><h3>Somerset Plaza Tower</h3><p>2395 Somerset St, Wichita, KS 67204 · <span class="tag">Private for-profit</span> · 100 units<br>Owner: Steele Properties IV LLC · Manager: Monroe Group Ltd. · Project-Based Section 8</p></div>
-  <div class="card"><h3>Greenway Park</h3><p>404 W Pawnee St, Wichita, KS 67213 · <span class="tag">Private for-profit</span> · 91 units<br>Owner: Steele Greenway, LLC · Manager: Monroe Group Ltd. · Project-Based Section 8</p></div>
-  <div class="card"><h3>Shadybrook Estates</h3><p>4925 Shadybrook St, Wichita, KS 67208 · <span class="tag">Private for-profit</span> · 78 units<br>Owner: Steele Shadybrook Estates, LLC · Manager: Monroe Group Ltd. · Project-Based Section 8 (HAP) + 4% LIHTC</p></div>
-  <div class="card"><h3>Nettleton Manor</h3><p>Bonner Springs, KS · <span class="tag">Private for-profit</span> · 76 units<br>Owner: Steele Properties LLC (Kansas portfolio) · Manager: Monroe Group Ltd. · Project-Based Section 8</p></div>
-  <div class="card"><h3>Almond Tree Apartments</h3><p>339 N Country Acres Ave, Wichita, KS 67212 · <span class="tag">Private for-profit</span> · 50 units<br>Owner: Steele Almond Tree, LP · Manager: Monroe Group Ltd. · Project-Based Section 8 + LIHTC</p></div>
-  <div class="card"><h3>Chelsea Plaza Homes</h3><p>566 Freeman Ct, Kansas City, KS 66101 · <span class="tag">Private tax-credit partnership</span> · 121 units<br>Owner: LIHTC partnership (see HUD LIHTC Database) · Waitlist managed by Kansas City, KS Housing Authority · LIHTC — all 121 units low-income</p></div>
-  <div class="card"><h3>Forest Glen Estates</h3><p>511 N 64th St, Kansas City, KS 66102 · <span class="tag">Tax-credit partnership</span><br>Owner: Forest Glen LIHTC LLP · Manager: not verified · LIHTC subsidized, accepts vouchers</p></div>
-  <div class="card"><h3>Sagebrook Townhomes</h3><p>660 Gateway Ct, Lawrence, KS 66049 · <span class="tag">Tax-credit partnership</span><br>Owner / manager: not yet documented · ★ Added by a tenant</p></div>
-  <div class="card"><h3>Turtle Hill Townhomes</h3><p>Kansas City, KS 66101 · <span class="tag">Nonprofit</span> · 58 units<br>Waitlist by KCK Housing Authority · LIHTC — 40 of 58 units low-income</p></div>
-  <div class="card"><h3>Wyandotte Towers</h3><p>915 Washington Blvd, Kansas City, KS 66101 · <span class="tag">Public — not private</span><br>Owner / manager: Kansas City, Kansas Housing Authority (KCKHA) · Public Housing</p></div>
+  <div class="profile hard-border hard-shadow">
+    <span class="badge private">Private — for-profit</span>
+    <h3 class="poster">Sunrise Tower AKA Harmony Heights</h3>
+    <p class="small dim" style="margin-top:4px">15 N 10th St · Kansas City, KS 66102 · 195 units · Seniors (62+) and people with disabilities · 12-story tower</p>
+    <p class="xs dim">HUD project 800007158 (195 units in HUD/manager listings, 193 in the KHRC bond filing).</p>
+    <div class="subhead">Who owns it — the chain</div>
+    <div style="margin-top:8px">
+      <div class="chainbox hard-border"><div class="lab">Owner of record (LLC)</div><div class="val">Steele Sunrise LLC (KHRC: Steele Properties IV LLC)</div></div><div class="arrow">↓</div>
+      <div class="chainbox hard-border"><div class="lab">Parent company</div><div class="val">Steele Properties LLC (Steele LLC)</div></div><div class="arrow">↓</div>
+      <div class="chainbox hard-border"><div class="lab">Managed by</div><div class="val">Monroe Group Ltd.</div></div><div class="arrow">↓</div>
+      <div class="chainbox hard-border"><div class="lab">Manager's home office</div><div class="val">6875 E Evans Ave, Denver, CO 80224</div></div><div class="arrow">↓</div>
+      <div class="chainbox hard-border"><div class="lab">Funded by</div><div class="val">Project-Based Section 8 + LIHTC</div></div>
+    </div>
+    <p class="small" style="background:var(--amber-bg);border-radius:8px;padding:12px;margin-top:12px">Residents here organized a tenant union, and the twelve demands sent September 25, 2026 to Steele and Monroe executives are the source of the "fighting for" list below.</p>
+    <p class="xs dim" style="margin-top:8px">Sources: <a href="https://www.monroegroup.com/property/harmony-heights/"><strong>monroegroup.com/property/harmony-heights</strong></a> · <a href="https://www.hud.gov/hud-partners/multifamily-property-search"><strong>HUD Multifamily Property Search</strong></a></p>
+    <div class="subhead">💳 How rent can be paid here</div>
+    <div class="rent hard-border"><div class="head">Money orders only — no checks, no digital payments</div><p class="small" style="margin-top:4px">Handed to a person at the office window or left in the drop box. A digital-only communications request dated October 14, 2026 is on file; no electronic payment option has been provided.</p></div>
+    <div class="subhead">✊ Conditions &amp; practices tenants are fighting for</div>
+    <ul class="fight">
+      <li><span class="mark">▸</span>Digital rent payment and communications</li>
+      <li><span class="mark">▸</span>Regular mold inspection by an on-site mold specialist, plus certified air-quality testing</li>
+      <li><span class="mark">▸</span>Routine pest control</li>
+      <li><span class="mark">▸</span>Reliable water, heat, and AC</li>
+      <li><span class="mark">▸</span>Working elevators, with project status, manager, and parts tracking shared — and a structural engineer on site</li>
+      <li><span class="mark">▸</span>A real service ticketing system with closed-loop communication</li>
+      <li><span class="mark">▸</span>Stairway doors accessible at all times (ADA), and broken stairwell handrails repaired</li>
+      <li><span class="mark">▸</span>After-hours key-fob front-door access not limited to 8:00–5:00</li>
+    </ul>
+    <div class="subhead">🧑‍🔧 Staffing roster</div>
+    <div class="roster" id="roster"></div>
+    <a class="btn navbtn" style="margin-top:8px" href="https://forms.gle/DicxpHXGtjTS6T2V7">+ Document a position</a>
+    <div class="subhead">📷 What it actually looks like — dated conditions</div>
+    <div class="empty" style="margin-top:8px">No condition reports yet for this building.</div>
+    <a class="btn navbtn" style="margin-top:8px" href="https://forms.gle/DicxpHXGtjTS6T2V7">+ Report a condition (with photo)</a>
+    <div class="subhead">👍👎 Tenant audit — this building</div>
+    <p class="small" style="margin-top:8px"><span class="thumbs"><span class="thumb up">👍 0</span><span class="thumb down">👎 0</span></span> · No entries yet. <a href="#audit">Log one in the daily audit log ↑</a></p>
+  </div>
 
-  <h2>Missouri edition</h2>
-  <p>Three buildings in St. Louis — Castle Park Apartments, Hillvale Apartments, and Union Sarah Apartments — all Project-Based Section 8, owned by Steele and run by Monroe Group, like the Kansas Steele buildings above.</p>
-
-  <h2>Building profile: Sunrise Tower AKA Harmony Heights</h2>
-  <p>15 N 10th St, Kansas City, KS 66102 · 195 units · Seniors (62+) and people with disabilities · 12-story tower · HUD project 800007158 (195 units in HUD/manager listings, 193 in the KHRC bond filing).</p>
-  <h3>Who owns it — the chain</h3>
-  <p>Owner of record: Steele Sunrise LLC (KHRC: Steele Properties IV LLC) → Parent: Steele Properties LLC (Steele LLC) → Managed by: Monroe Group Ltd. → Manager home office: 6875 E Evans Ave, Denver, CO 80224 → Funded by: Project-Based Section 8 + LIHTC.</p>
-  <p>Residents here organized a tenant union, and the twelve demands sent September 25, 2026 to Steele and Monroe executives are the source of the "fighting for" list below.</p>
-  <h3>💳 How rent can be paid here</h3>
-  <p><strong>Money orders only — no checks, no digital payments</strong>, handed to a person at the office window or left in the drop box. A digital-only communications request dated October 14, 2026 is on file; no electronic payment option has been provided.</p>
-  <h3>✊ Conditions &amp; practices tenants are fighting for</h3>
-  <ul>
-    <li>Digital rent payment and communications</li>
-    <li>Regular mold inspection by an on-site mold specialist, plus certified air-quality testing</li>
-    <li>Routine pest control</li>
-    <li>Reliable water, heat, and AC</li>
-    <li>Working elevators, with project status, manager, and parts tracking shared — and a structural engineer on site</li>
-    <li>A real service ticketing system with closed-loop communication</li>
-    <li>Stairway doors accessible at all times (ADA), and broken stairwell handrails repaired</li>
-    <li>After-hours key-fob front-door access not limited to 8:00–5:00</li>
-  </ul>
-  <p>Sources: <a href="https://www.monroegroup.com/property/harmony-heights/">monroegroup.com/property/harmony-heights</a> · <a href="https://www.hud.gov/hud-partners/multifamily-property-search">HUD Multifamily Property Search</a></p>
-
-  <h2>Get help in Kansas</h2>
-  <ul>
-    <li><strong>Kansas Legal Services</strong> — <a href="tel:3162673975">316-267-3975</a> (KCK office 913-621-0200) · <a href="https://www.kansaslegalservices.org/page/63/get-help">kansaslegalservices.org/get-help</a></li>
-    <li><strong>Kansas Housing Resources Corporation (KHRC)</strong> — <a href="https://kshousingcorp.org/wp-content/uploads/2025/06/PAB-Allocation-List-06.05.2025.pdf">KHRC bond allocation list (PDF)</a></li>
-    <li><strong>KCK Tenant Union at Harmony Heights</strong> — <a href="https://forms.gle/DicxpHXGtjTS6T2V7">Report an Issue form</a></li>
-    <li><strong>HUD Multifamily Housing Complaint Line</strong> — <a href="tel:18006858470">1-800-685-8470</a>, TTY 1-800-432-2209, Mon–Fri 9 a.m.–5 p.m. Eastern · <a href="https://www.hud.gov/contactus/multifamily-housing-complaint">hud.gov/multifamily-housing-complaint</a></li>
-  </ul>
-
-  <h2>Owner spotlight: Steele / Monroe</h2>
-  <p><strong>Steele owns it. Monroe runs it. Denver, Colorado decides it.</strong> Steele's portfolio page lists 100+ properties and 10,000+ units nationwide. Owner and manager share one headquarters — 6875 E Evans Ave, Denver, CO — and Monroe is Steele's sister company, so complaints about the manager go to the owner's own family. This directory lists 10 of their buildings in 2 states: Kansas City and Bonner Springs, five in Wichita, plus Hillvale, Castle Park, and Union Sarah in St. Louis — all Project-Based Section 8, all HUD-paid, all run by the same Denver pair.</p>
-  <p>Sources: <a href="https://www.steelellc.com/portfolio/">steelellc.com/portfolio</a> · <a href="https://www.steelellc.com/property/category/kansas/">steelellc.com — Kansas properties</a> · <a href="https://www.monroegroup.com/property/harmony-heights/">monroegroup.com — Harmony Heights</a></p>
-
-  <h2>Report a building, a condition, or what happened to you</h2>
-  <p>The full Who Owns the Building? site also collects a daily tenant audit log, tenant reports, condition reports with photos, and new buildings. Fifty dated entries are a pattern — and a pattern is evidence. On this page, send reports through the KCK Tenant Union <a href="https://forms.gle/DicxpHXGtjTS6T2V7">Report an Issue form</a>. Never guess an owner — leave it blank or unknown rather than wrong.</p>
-
-  <h2>Look up any building yourself</h2>
-  <ol>
-    <li><a href="https://www.hud.gov/hud-partners/multifamily-property-search">HUD Multifamily Property Search</a></li>
-    <li><a href="https://www.hud.gov/hud-partners/multifamily-assist-section8-database">HUD Assistance &amp; Section 8 Database</a></li>
-    <li><a href="https://preservationdatabase.org/documentation/program-descriptions/">National Housing Preservation Database</a> — which notes 417,515 homes nationally with restrictions expiring within five years</li>
-    <li>Your lease and your rent receipts</li>
-    <li>County records / register of deeds</li>
-  </ol>
-  <h3>Private vs. public vs. non-profit — why it matters</h3>
-  <p>A for-profit LLC answers to its owners and investors. A LIHTC building carries a 30-year deed restriction, and investors own most of the LLC for the first 15 years. A public or non-profit owner answers to a board — Wyandotte Towers, above, is public housing run by the KCK Housing Authority, which includes a resident-elected commissioner. Who owns the building decides who you can hold accountable, and how.</p>
-
-  <p class="back"><a href="index.html">← Back to KCK Tenant Union at Harmony Heights</a></p>
+  <section style="margin-top:32px" class="profile hard-border hard-shadow">
+    <div class="eyebrow">Kansas edition — resources</div>
+    <h3 class="poster" style="font-size:24px;margin-top:4px">Get help in Kansas</h3>
+    <p class="small dim" style="margin-top:4px;max-width:42rem">Free help for tenants — legal aid, the housing agency, your tenant union, and the federal complaint line.</p>
+    <div class="grid2" style="margin-top:12px">
+      <div class="rescard hard-border"><div class="kind">⚖️ Legal aid</div><div class="rname">Kansas Legal Services</div><p class="small" style="margin-top:4px">Free legal help for low-income Kansans. Call: <a href="tel:3162673975"><strong style="text-decoration:underline">316-267-3975</strong></a> (KCK office 913-621-0200)</p><a href="https://www.kansaslegalservices.org/page/63/get-help" style="font-weight:700;font-size:14px">kansaslegalservices.org/get-help →</a></div>
+      <div class="rescard hard-border"><div class="kind">🏛️ Housing agency</div><div class="rname">Kansas Housing Resources Corporation (KHRC)</div><p class="small" style="margin-top:4px">The state agency behind the bond filings that name these owners.</p><a href="https://kshousingcorp.org/wp-content/uploads/2025/06/PAB-Allocation-List-06.05.2025.pdf" style="font-weight:700;font-size:14px">KHRC bond allocation list (PDF) →</a></div>
+      <div class="rescard hard-border"><div class="kind">✊ Tenant union</div><div class="rname">KCK Tenant Union at Harmony Heights</div><p class="small" style="margin-top:4px">Report an issue at your building — conditions, management, rent, notices.</p><a href="https://forms.gle/DicxpHXGtjTS6T2V7" style="font-weight:700;font-size:14px">Report an Issue form →</a></div>
+      <div class="rescard hard-border"><div class="kind">📞 Complaints</div><div class="rname">HUD Multifamily Housing Complaint Line</div><p class="small" style="margin-top:4px">Call: <a href="tel:18006858470"><strong style="text-decoration:underline">1-800-685-8470</strong></a>, TTY 1-800-432-2209, Mon–Fri 9 a.m.–5 p.m. Eastern</p><a href="https://www.hud.gov/contactus/multifamily-housing-complaint" style="font-weight:700;font-size:14px">hud.gov/multifamily-housing-complaint →</a></div>
+    </div>
+  </section>
 </main>
-<footer>
-  Building data cross-checked Nov 2026 against HUD, Steele Properties, Monroe Group, Kansas Housing Resources Corp. bond allocations, City of St. Louis IDA filings for Hillvale, the Kansas City, Kansas Housing Authority, and AffordableHousingOnline. Tenant entries are tenant-documented and dated; verify ownership in HUD's search before relying on it for a filing.<br><br>
-  KCK Tenant Union at Harmony Heights · Kansas City, Kansas
-</footer>
+
+<section class="col">
+  <div class="spotlight2 hard-border hard-shadow">
+    <div class="eyebrow">Owner spotlight — one pattern, repeated</div>
+    <h2 class="poster">Steele owns it.<br>Monroe runs it.<br>Denver, Colorado decides it.</h2>
+    <div class="grid3" style="margin-top:16px">
+      <div class="innerbox"><div class="statn">100+ properties</div><p>10,000+ units nationwide, per Steele's own portfolio page.</p></div>
+      <div class="innerbox"><div class="statn">Same address</div><p>Owner and manager share one headquarters — 6875 E Evans Ave, Denver, CO. Monroe is Steele's sister company, so complaints about the manager go to the owner's own family.</p></div>
+      <div class="innerbox"><div class="statn">10 buildings, 2 states</div><p>In this directory: Kansas City, Bonner Springs, five in Wichita, plus Hillvale, Castle Park, and Union Sarah in St. Louis — all Project-Based Section 8, all HUD-paid, all run by the same Denver pair.</p></div>
+    </div>
+    <p class="xs" style="margin-top:12px;opacity:.8">Sources: <a href="https://www.steelellc.com/portfolio/" style="color:var(--bg)">steelellc.com/portfolio</a> · <a href="https://www.steelellc.com/property/category/kansas/" style="color:var(--bg)">steelellc.com — Kansas</a> · <a href="https://www.monroegroup.com/property/harmony-heights/" style="color:var(--bg)">monroegroup.com — Harmony Heights</a></p>
+  </div>
+</section>
+
+<section class="col">
+  <h2 class="poster">Tenant reports</h2>
+  <p class="small dim" style="margin-top:4px;max-width:42rem">What tenants are seeing, in their own words — dated and on the record.</p>
+  <div class="formpanel hard-border" style="margin-top:16px">
+    <div class="fgrid" style="grid-template-columns:1fr">
+      <div><label>Building</label><select class="hard-border"><option>Sunrise Tower AKA Harmony Heights</option><option>Another building in the directory</option></select></div>
+      <div><label>About</label><select class="hard-border"><option>Conditions</option><option>Management</option><option>Rent/fees</option><option>Eviction/notice</option><option>Ownership change</option><option>Good news</option><option>Other</option></select></div>
+      <div><label>You are a</label><select class="hard-border"><option>Current tenant</option><option>Former tenant</option><option>Neighbor</option><option>Organizer</option><option>Family/advocate</option></select></div>
+    </div>
+    <div style="margin-top:8px"><label>Your report</label><textarea rows="3" class="hard-border"></textarea></div>
+    <p class="small dim">Reports on kcktenants.org are collected through the Report an Issue form.</p>
+    <a class="btn navbtn next" href="https://forms.gle/DicxpHXGtjTS6T2V7" style="border-radius:8px;padding:10px 20px">Post report</a>
+  </div>
+  <div class="empty" style="margin-top:12px">No reports yet — be the first.</div>
+</section>
+
+<section class="col" id="add-building">
+  <h2 class="poster">Add a building</h2>
+  <p class="small dim" style="margin-top:4px;max-width:42rem">Know a building that belongs in this directory? Add it. Never guess an owner — leave it blank or unknown rather than wrong.</p>
+  <div class="formpanel hard-border" style="margin-top:16px">
+    <div class="fgrid">
+      <div><label>Building name *</label><input class="hard-border"></div>
+      <div><label>Street address</label><input class="hard-border"></div>
+      <div><label>City *</label><input class="hard-border"></div>
+      <div><label>State</label><select class="hard-border"><option>Kansas</option><option>Missouri</option><option>Another state — starts a new edition</option></select></div>
+      <div><label>ZIP</label><input class="hard-border"></div>
+      <div><label>Owner</label><input class="hard-border"></div>
+      <div><label>Manager</label><input class="hard-border"></div>
+      <div><label>Units</label><input class="hard-border"></div>
+      <div><label>Owner type</label><select class="hard-border"><option>Don't know yet</option><option>Private for-profit</option><option>Tax-credit (LIHTC)</option><option>Non-profit</option><option>Public housing authority</option></select></div>
+      <div><label>Program</label><input class="hard-border"></div>
+    </div>
+    <div style="margin-top:8px"><label>Anything tenants should know</label><textarea rows="2" class="hard-border"></textarea></div>
+    <a class="btn submit" style="width:auto;padding:10px 20px;border-radius:8px" href="https://forms.gle/DicxpHXGtjTS6T2V7">Add building to the directory</a>
+  </div>
+</section>
+
+<section class="col">
+  <h2 class="poster">Look up any building yourself</h2>
+  <div style="margin-top:12px">
+    <div class="stepcard hard-border"><div class="t">1 · HUD Multifamily Property Search</div><p class="small" style="margin-top:4px">The federal record of who owns and manages assisted housing.</p><a href="https://www.hud.gov/hud-partners/multifamily-property-search" style="font-weight:700;font-size:14px">Open it →</a></div>
+    <div class="stepcard hard-border"><div class="t">2 · HUD Assistance &amp; Section 8 Database</div><p class="small" style="margin-top:4px">Which buildings have federal assistance contracts, and for how many homes.</p><a href="https://www.hud.gov/hud-partners/multifamily-assist-section8-database" style="font-weight:700;font-size:14px">Open it →</a></div>
+    <div class="stepcard hard-border"><div class="t">3 · National Housing Preservation Database</div><p class="small" style="margin-top:4px">Tracks 5M+ federally assisted homes — and notes 417,515 homes nationally with restrictions expiring within five years.</p><a href="https://preservationdatabase.org/documentation/program-descriptions/" style="font-weight:700;font-size:14px">Open it →</a></div>
+    <div class="stepcard hard-border"><div class="t">4 · The lease and rent receipts</div><p class="small" style="margin-top:4px">Your own paperwork names the owner, the manager, and how rent must be paid.</p></div>
+    <div class="stepcard hard-border"><div class="t">5 · County records / register of deeds</div><p class="small" style="margin-top:4px">Deeds and mortgages are public — the paper trail behind the LLC.</p></div>
+  </div>
+  <div class="panel2 hard-border" style="margin-top:16px;border-radius:16px">
+    <div style="font-family:'Archivo',system-ui,sans-serif;font-weight:900;text-transform:uppercase">Private vs. public vs. non-profit — why it matters</div>
+    <div class="grid3" style="margin-top:8px">
+      <p class="small"><strong style="color:var(--accent)">Private for-profit —</strong> an LLC answers to its owners and investors.</p>
+      <p class="small"><strong style="color:var(--amber)">Tax-credit (LIHTC) —</strong> a 30-year deed restriction; investors own most of the LLC for the first 15 years.</p>
+      <p class="small"><strong style="color:var(--teal)">Public / non-profit —</strong> answers to a board. Wyandotte Towers is public housing run by the KCK Housing Authority, which includes a resident-elected commissioner.</p>
+    </div>
+    <p class="small" style="margin-top:8px">Who owns the building decides who you can hold accountable, and how.</p>
+  </div>
+  <footer>Building data cross-checked Nov 2026 against HUD, Steele Properties, Monroe Group, Kansas Housing Resources Corp. bond allocations, City of St. Louis IDA filings for Hillvale, the Kansas City, Kansas Housing Authority, and AffordableHousingOnline. Tenant entries are tenant-documented and dated; verify ownership in HUD's search before relying on it for a filing.<br><br><a href="index.html">← Back to KCK Tenant Union at Harmony Heights</a></footer>
+</section>
+
+<script>
+var B=[
+{n:"Sunrise Tower AKA Harmony Heights",a:"15 N 10th St",c:"Kansas City",z:"KS 66102",t:"private",tl:"Private — for-profit",u:"195 units",o:"Steele Sunrise LLC — listed in KHRC bond filings as Steele Properties IV LLC",m:"Monroe Group Ltd.",p:"Project-Based Section 8 + LIHTC",s:"Kansas",sel:true},
+{n:"Shadyway Plaza Tower",a:"1421 N Spruce Ave",c:"Wichita",z:"KS 67214",t:"private",tl:"Private — for-profit",u:"100 units",o:"Steele Properties III LLC",m:"Monroe Group Ltd.",p:"Project-Based Section 8 + LIHTC (60% AMI)",s:"Kansas"},
+{n:"Somerset Plaza Tower",a:"2395 Somerset St",c:"Wichita",z:"KS 67204",t:"private",tl:"Private — for-profit",u:"100 units",o:"Steele Properties IV LLC",m:"Monroe Group Ltd.",p:"Project-Based Section 8",s:"Kansas"},
+{n:"Greenway Park",a:"404 W Pawnee St",c:"Wichita",z:"KS 67213",t:"private",tl:"Private — for-profit",u:"91 units",o:"Steele Greenway, LLC",m:"Monroe Group Ltd.",p:"Project-Based Section 8",s:"Kansas"},
+{n:"Shadybrook Estates",a:"4925 Shadybrook St",c:"Wichita",z:"KS 67208",t:"private",tl:"Private — for-profit",u:"78 units",o:"Steele Shadybrook Estates, LLC",m:"Monroe Group Ltd.",p:"Project-Based Section 8 (HAP) + 4% LIHTC",s:"Kansas"},
+{n:"Nettleton Manor",a:"",c:"Bonner Springs",z:"KS",t:"private",tl:"Private — for-profit",u:"76 units",o:"Steele Properties LLC (Kansas portfolio)",m:"Monroe Group Ltd.",p:"Project-Based Section 8",s:"Kansas"},
+{n:"Almond Tree Apartments",a:"339 N Country Acres Ave",c:"Wichita",z:"KS 67212",t:"private",tl:"Private — for-profit",u:"50 units",o:"Steele Almond Tree, LP",m:"Monroe Group Ltd.",p:"Project-Based Section 8 + LIHTC",s:"Kansas"},
+{n:"Chelsea Plaza Homes",a:"566 Freeman Ct",c:"Kansas City",z:"KS 66101",t:"lihtc",tl:"Private — tax-credit partnership",u:"121 units",o:"LIHTC partnership (see HUD LIHTC Database)",m:"Waitlist managed by Kansas City, KS Housing Authority",p:"LIHTC — all 121 units low-income",s:"Kansas"},
+{n:"Forest Glen Estates",a:"511 N 64th St",c:"Kansas City",z:"KS 66102",t:"lihtc",tl:"Private — tax-credit partnership",u:"",o:"Forest Glen LIHTC LLP",m:"Not verified",p:"LIHTC subsidized, accepts vouchers",s:"Kansas"},
+{n:"Sagebrook Townhomes",a:"660 Gateway Ct",c:"Lawrence",z:"KS 66049",t:"lihtc",tl:"Private — tax-credit partnership",u:"",o:"Not yet documented",m:"Not yet documented",p:"",s:"Kansas",star:true},
+{n:"Turtle Hill Townhomes",a:"",c:"Kansas City",z:"KS 66101",t:"nonprofit",tl:"Nonprofit owner",u:"58 units",o:"Nonprofit owner",m:"Waitlist by KCK Housing Authority",p:"LIHTC — 40 of 58 units low-income",s:"Kansas"},
+{n:"Wyandotte Towers",a:"915 Washington Blvd",c:"Kansas City",z:"KS 66101",t:"public",tl:"Public — not private",u:"",o:"Kansas City, Kansas Housing Authority (KCKHA)",m:"Kansas City, Kansas Housing Authority (KCKHA)",p:"Public Housing",s:"Kansas"},
+{n:"Castle Park Apartments",a:"",c:"St. Louis",z:"MO",t:"private",tl:"Private — for-profit",u:"",o:"Steele Properties",m:"Monroe Group Ltd.",p:"Project-Based Section 8",s:"Missouri"},
+{n:"Hillvale Apartments",a:"",c:"St. Louis",z:"MO",t:"private",tl:"Private — for-profit",u:"",o:"Steele Properties",m:"Monroe Group Ltd.",p:"Project-Based Section 8",s:"Missouri"},
+{n:"Union Sarah Apartments",a:"",c:"St. Louis",z:"MO",t:"private",tl:"Private — for-profit",u:"",o:"Steele Properties",m:"Monroe Group Ltd.",p:"Project-Based Section 8",s:"Missouri"}];
+var edition="Kansas",filter="all",city="all";
+function render(){
+  var q=(document.getElementById('search').value||"").toLowerCase(),g=document.getElementById('grid');g.innerHTML="";var any=false;
+  B.forEach(function(b){
+    if(b.s!==edition)return;
+    if(filter!=="all"&&b.t!==filter)return;
+    if(city!=="all"&&b.c!==city)return;
+    var hay=(b.n+" "+b.a+" "+b.c+" "+b.o+" "+b.m).toLowerCase(); if(q&&hay.indexOf(q)<0)return;
+    any=true;
+    var d=document.createElement('button');d.className="bcard hard-border"+(b.sel?" selected":"");
+    d.innerHTML='<div class="top"><span class="badge '+b.t+'">'+b.tl+'</span>'+(b.u?'<span class="units">'+b.u+'</span>':'')+'</div><div class="bname">'+b.n+'</div><div class="small dim">'+(b.a?b.a+" · ":"")+b.c+", "+b.z+'</div><div class="small" style="margin-top:8px"><strong>Owner:</strong> '+b.o+'</div><div class="small"><strong>Manager:</strong> '+b.m+'</div>'+(b.p?'<div class="xs dim" style="margin-top:4px">'+b.p+'</div>':'')+(b.star?'<div style="font-size:11px;margin-top:4px;font-weight:700;color:var(--amber)">★ Added by a tenant</div>':'');
+    d.onclick=function(){B.forEach(function(x){x.sel=false});b.sel=true;render();};
+    g.appendChild(d);
+  });
+  document.getElementById('noresult').style.display=any?"none":"block";
+  document.getElementById('dirTitle').textContent="The directory — "+edition+" edition";
+}
+document.getElementById('search').addEventListener('input',render);
+document.querySelectorAll('#filters [data-f]').forEach(function(btn){btn.onclick=function(){document.querySelectorAll('#filters [data-f]').forEach(function(x){x.setAttribute('aria-pressed','false')});btn.setAttribute('aria-pressed','true');filter=btn.getAttribute('data-f');render();};});
+document.getElementById('citySel').onchange=function(){city=this.value;render();};
+document.querySelectorAll('[data-edition]').forEach(function(t){t.onclick=function(){document.querySelectorAll('[data-edition]').forEach(function(x){x.classList.remove('selected')});t.classList.add('selected');edition=t.getAttribute('data-edition');render();};});
+var steps=["In Project-Based Section 8, rent is about 30% of household income. How it must be paid is set building by building. In the Kansas City tower in this directory, it is money orders only — no checks, no digital payments — handed to a person at the office window or left in the drop box.",
+"HUD pays the rest. The federal government pays the owner the balance of the rent every month, through a Housing Assistance Payments (HAP) contract.",
+"The owner is an LLC. The building is held by a limited-liability company, often formed for that one property, owned in turn by a parent company in another state.",
+"The manager takes a fee. A management company — often the owner's own sister company — is paid a fee out of that public and resident money to run the building.",
+"Investors get the credits. Where Low-Income Housing Tax Credits (LIHTC) financed the building, investors receive tax credits in exchange for their investment, and the building must stay income-restricted for 30 years."];
+var si=0;
+function setStep(i){si=Math.max(0,Math.min(4,i));document.getElementById('stepbody').textContent=steps[si];document.querySelectorAll('#steps .step').forEach(function(s,j){s.setAttribute('aria-pressed',j===si?'true':'false')});var b=document.getElementById('backBtn');b.disabled=si===0;b.style.opacity=si===0?.4:1;var n=document.getElementById('nextBtn');n.disabled=si===4;n.style.opacity=si===4?.4:1;}
+document.querySelectorAll('#steps .step').forEach(function(s,j){s.onclick=function(){setStep(j)};});
+document.getElementById('backBtn').onclick=function(){setStep(si-1)};
+document.getElementById('nextBtn').onclick=function(){setStep(si+1)};
+var R=["Community Manager","Assistant Manager","Maintenance Supervisor","Maintenance Technician","Front Desk / Office Staff","Janitorial / Housekeeping","Resident Services Coordinator","Security"];
+var rg=document.getElementById('roster');R.forEach(function(r){var d=document.createElement('div');d.className="rpos hard-border";d.innerHTML='<span class="t">'+r+'</span><span class="xs dim">Not yet documented</span>';rg.appendChild(d);});
+var up=document.getElementById('upBtn'),dn=document.getElementById('downBtn');
+up.onclick=function(){up.className="sel-up";dn.className="";};
+dn.onclick=function(){dn.className="sel-down";up.className="";};
+render();
+</script>
 </body>
 </html>
