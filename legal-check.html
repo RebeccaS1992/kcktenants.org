@@ -47,6 +47,9 @@ ol.tight li{margin:6px 0}
 .check li{display:flex;gap:10px;background:var(--surface);border:2px solid var(--border);border-radius:8px;padding:12px;margin-bottom:8px;font-size:15px}
 .check .box{font-weight:900;color:var(--accent)}
 footer{margin-top:48px}
+.disclaimer{font-size:12px;color:var(--dim);margin-top:12px;max-width:42rem}
+.disclaimer summary{cursor:pointer;color:var(--accent);text-decoration:underline;font-size:12px}
+.disclaimer p{margin-top:8px;line-height:1.5}
 </style>
 </head>
 <body>
@@ -56,11 +59,6 @@ footer{margin-top:48px}
 <h1 class="poster">Legal Check</h1>
 <p class="intro"><strong>Monroe Group's October 13, 2026 answers to the KCK Tenant Union demands — checked against the law.</strong> Prepared October 2026. Subject property: Harmony Heights Apartments, Kansas City, Kansas. Management: Monroe Group Ltd. Owner entity on court filings: Steele Sunrise LLC dba Harmony Heights.</p>
 <p class="small dim">This document tests each management answer against federal HUD maintenance standards (24 CFR Part 5, Subpart G — NSPIRE), the HUD Model Lease, Kansas landlord–tenant law (K.S.A. 58-2501 et seq.), and related tenant-rights rules (24 CFR Part 245; 24 CFR § 880.612; 24 CFR § 880.607(c)(2); 24 CFR § 880.608(a)). Citations are to the regulatory standards applied; they do not claim to quote the October 13 letter itself.</p>
-
-<div class="warn hard-border">
-<p class="poster">⚠️ Important Disclaimer</p>
-<p class="small">This is an AI-assisted legal information summary for tenants. It is <strong>not legal advice</strong> and does <strong>not</strong> create an attorney–client relationship. The conclusions depend on the management statements as described and on facts still to be verified. If Monroe Group provides the documents requested below — a certified building evaluation, independent environmental test results, and the Spectrum contract — some conclusions may change. Tenants should consult a licensed Kansas attorney before acting on this document. All statements are based on the management letter as presented, not on independent inspection.</p>
-</div>
 
 <div class="jump">
 <a href="#at-a-glance">At a Glance</a>
@@ -272,7 +270,10 @@ footer{margin-top:48px}
 
 <footer>
 <p class="small dim">KCK Tenant Union at Harmony Heights · <a href="index.html">kcktenants.org</a> · <a href="who-owns-the-building.html">Who Owns the Building?</a></p>
-<p class="small dim">This page is legal information, not legal advice. It does not create an attorney–client relationship.</p>
+<details class="disclaimer">
+<summary>Disclaimer</summary>
+<p>This is an AI-assisted legal information summary for tenants. It is <strong>not legal advice</strong> and does <strong>not</strong> create an attorney–client relationship. The conclusions depend on the management statements as described and on facts still to be verified. If Monroe Group provides the documents requested in this document — a certified building evaluation, independent environmental test results, and the Spectrum contract — some conclusions may change. Tenants should consult a licensed Kansas attorney before acting on this document. All statements are based on the management letter as presented, not on independent inspection.</p>
+</details>
 </footer>
 
 </div>
