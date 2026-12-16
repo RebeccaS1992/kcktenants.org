@@ -33,6 +33,16 @@ a{color:var(--accent)}
 table.glance{width:100%;border-collapse:collapse;margin-top:16px;font-size:14px}
 table.glance th,table.glance td{border:2px solid var(--border);padding:10px;text-align:left;vertical-align:top;background:var(--surface)}
 table.glance th{font-family:'Archivo',system-ui,sans-serif;font-weight:900;text-transform:uppercase;font-size:12px;letter-spacing:.05em}
+@media(max-width:600px){
+table.glance,table.glance tbody,table.glance tr,table.glance td{display:block;width:100%}
+table.glance tr.headrow{display:none}
+table.glance tr{border:2px solid var(--border);border-radius:8px;margin-bottom:10px;overflow:hidden}
+table.glance td{border:none;border-top:1px solid var(--border)}
+table.glance td:first-child{border-top:none;background:var(--surface2);font-family:'Archivo',system-ui,sans-serif;font-weight:900}
+table.glance td:nth-child(2){font-weight:700;font-size:15px}
+table.glance td::before{content:attr(data-l);display:block;font-family:'Archivo',system-ui,sans-serif;font-weight:700;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-bottom:2px}
+table.glance td:first-child::before,table.glance td:nth-child(2)::before{content:none}
+}
 .verdict{font-weight:700}
 .item{background:var(--surface);border-radius:12px;padding:16px;margin-top:12px}
 .item h3{font-family:'Archivo',system-ui,sans-serif;font-weight:900;font-size:18px;margin:0 0 8px;line-height:1.2}
@@ -77,19 +87,19 @@ footer{margin-top:48px}
 <strong>This legal check says:</strong> Some of that is true. Some of it is <strong>legally questionable</strong> or <strong>unverifiable</strong> because Monroe Group will not show its proof.</p>
 
 <table class="glance">
-<tr><th>#</th><th>Demand / Issue</th><th>What management said</th><th>The legal verdict</th></tr>
-<tr><td>1</td><td>Digital work-order ticketing</td><td>No electronic system; use phone, paper, or in-person</td><td class="verdict">Cannot reasonably be enforced by HUD — no rule requires it. Residents can still demand written confirmation of every request.</td></tr>
-<tr><td>2</td><td>Elevator modernization</td><td>Engineer assessed; will modernize when "appropriate"; no timeline</td><td class="verdict">Legally consistent with how housing authorities interpret the rules. Still ask for the assessment in writing.</td></tr>
-<tr><td>3</td><td>Front door access hours</td><td>Rear entrance stays the 24/7 main entrance; front door exit only; fire department approval claimed</td><td class="verdict">Legally questionable — approval claimed, not shown. Residents can demand the <strong>written fire-department approval</strong>.</td></tr>
-<tr><td>4</td><td>Hallway alarm system</td><td>Alarm is functioning as designed; sounds on stairwell-door exit</td><td class="verdict">Legally questionable — no answer on the continuous ringing residents reported.</td></tr>
-<tr><td>5</td><td>Stairwell 15-sec delayed egress</td><td>Says it is code-compliant</td><td class="verdict">Legally questionable — needs verification. If unapproved, it may violate NSPIRE.</td></tr>
-<tr><td>6</td><td>Stairwell handrails</td><td>One 8th-floor handrail identified; repair complete</td><td class="verdict"><strong>YES — scored met Oct 15</strong> (per management; residents have not verified).</td></tr>
-<tr><td>7</td><td>Mold and air quality</td><td>9-month-old report; will not provide current report</td><td class="verdict">Legally questionable — residents can demand current independent testing.</td></tr>
-<tr><td>8</td><td>Floor 10 cleanup</td><td>Professional biohazard remediation done; flooring replaced</td><td class="verdict"><strong>YES — fixed Oct 7, scored met Oct 15.</strong></td></tr>
-<tr><td>9</td><td>Spectrum contract</td><td>Free amenities, no details</td><td class="verdict">Legally questionable — residents can demand to know whether any portion of rent pays for Spectrum and what the contract requires.</td></tr>
-<tr><td>10</td><td>Resident ↔ technician communication</td><td>Will pass concerns to "appropriate" departments</td><td class="verdict">Legally questionable — residents can demand specific written answers about building conditions.</td></tr>
-<tr><td>11</td><td>Structural engineer on site</td><td>Won't provide written report; only says a consultant assessed it</td><td class="verdict">Legally questionable — residents can demand the written report and date of inspection.</td></tr>
-<tr><td>12</td><td>Lifeline program review</td><td>Asks what specifically is being requested</td><td class="verdict">Legally questionable — the demand was a review of the <strong>FCC Lifeline federal program</strong>; management asked for specifics instead of answering.</td></tr>
+<tr class="headrow"><th>#</th><th>Demand / Issue</th><th>What management said</th><th>The legal verdict</th></tr>
+<tr><td>1</td><td>Digital work-order ticketing</td><td data-l="What management said">No electronic system; use phone, paper, or in-person</td><td class="verdict" data-l="The legal verdict">Cannot reasonably be enforced by HUD — no rule requires it. Residents can still demand written confirmation of every request.</td></tr>
+<tr><td>2</td><td>Elevator modernization</td><td data-l="What management said">Engineer assessed; will modernize when "appropriate"; no timeline</td><td class="verdict" data-l="The legal verdict">Legally consistent with how housing authorities interpret the rules. Still ask for the assessment in writing.</td></tr>
+<tr><td>3</td><td>Front door access hours</td><td data-l="What management said">Rear entrance stays the 24/7 main entrance; front door exit only; fire department approval claimed</td><td class="verdict" data-l="The legal verdict">Legally questionable — approval claimed, not shown. Residents can demand the <strong>written fire-department approval</strong>.</td></tr>
+<tr><td>4</td><td>Hallway alarm system</td><td data-l="What management said">Alarm is functioning as designed; sounds on stairwell-door exit</td><td class="verdict" data-l="The legal verdict">Legally questionable — no answer on the continuous ringing residents reported.</td></tr>
+<tr><td>5</td><td>Stairwell 15-sec delayed egress</td><td data-l="What management said">Says it is code-compliant</td><td class="verdict" data-l="The legal verdict">Legally questionable — needs verification. If unapproved, it may violate NSPIRE.</td></tr>
+<tr><td>6</td><td>Stairwell handrails</td><td data-l="What management said">One 8th-floor handrail identified; repair complete</td><td class="verdict" data-l="The legal verdict"><strong>YES — scored met Oct 15</strong> (per management; residents have not verified).</td></tr>
+<tr><td>7</td><td>Mold and air quality</td><td data-l="What management said">9-month-old report; will not provide current report</td><td class="verdict" data-l="The legal verdict">Legally questionable — residents can demand current independent testing.</td></tr>
+<tr><td>8</td><td>Floor 10 cleanup</td><td data-l="What management said">Professional biohazard remediation done; flooring replaced</td><td class="verdict" data-l="The legal verdict"><strong>YES — fixed Oct 7, scored met Oct 15.</strong></td></tr>
+<tr><td>9</td><td>Spectrum contract</td><td data-l="What management said">Free amenities, no details</td><td class="verdict" data-l="The legal verdict">Legally questionable — residents can demand to know whether any portion of rent pays for Spectrum and what the contract requires.</td></tr>
+<tr><td>10</td><td>Resident ↔ technician communication</td><td data-l="What management said">Will pass concerns to "appropriate" departments</td><td class="verdict" data-l="The legal verdict">Legally questionable — residents can demand specific written answers about building conditions.</td></tr>
+<tr><td>11</td><td>Structural engineer on site</td><td data-l="What management said">Won't provide written report; only says a consultant assessed it</td><td class="verdict" data-l="The legal verdict">Legally questionable — residents can demand the written report and date of inspection.</td></tr>
+<tr><td>12</td><td>Lifeline program review</td><td data-l="What management said">Asks what specifically is being requested</td><td class="verdict" data-l="The legal verdict">Legally questionable — the demand was a review of the <strong>FCC Lifeline federal program</strong>; management asked for specifics instead of answering.</td></tr>
 </table>
 </section>
 
